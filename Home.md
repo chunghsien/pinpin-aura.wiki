@@ -23,12 +23,13 @@
 
 6. 📖 [資料表設計規範](資料表設計規範)
 
+7. 📖 [GitHub Issue 使用規範](GitHub Issue 使用規範) 
 ---
 
 ## 📚 第三階段：ADR 設計決策記錄
 
-7. [ADR-0001 使用 Blade 取代 Livewire](ADR-0001-使用-Blade-取代-Livewire)
+8. [ADR-0001 使用 Blade 取代 Livewire](ADR-0001-使用-Blade-取代-Livewire)
 
-8. [ADR-0002 容器管理方案選型](ADR-0002-容器管理方案選型)
+9. [ADR-0002 容器管理方案選型](ADR-0002-容器管理方案選型)
 
 ---
